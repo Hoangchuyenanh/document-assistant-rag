@@ -61,7 +61,7 @@ flowchart LR
 
 ## Quick start (clean checkout)
 
-Requires **Python 3.12+** (CI tests 3.12 and 3.13) and Git. Docker is optional.
+Requires **Python 3.12+** (CI tests 3.12 and 3.13) and Git. Docker is optional: it is only needed to build the container image.
 
 **Windows (PowerShell)**
 
