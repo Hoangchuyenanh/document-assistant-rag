@@ -1,5 +1,7 @@
 # Document Assistant
 
+[![CI](https://github.com/Hoangchuyenanh/document-assistant-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/Hoangchuyenanh/document-assistant-rag/actions/workflows/ci.yml)
+
 A small, tested **retrieval-augmented question-answering API** over a corpus of study notes,
 built with FastAPI. It answers only from the notes, cites a `source_id` for every answer, and
 refuses when no note supports one. It ships with security controls, a regression-tested
@@ -28,7 +30,7 @@ POST /ask {"question": "How do I resolve a merge conflict?"}
 - **Data governance:** the corpus is validated at load time against data-acceptance rules
   (licence, sensitivity, no personal data, no culturally restricted material). Loading fails
   closed.
-- **Quality:** 150 pytest cases (fixtures, parametrisation, mocked LLM and HTTP calls), ruff
+- **Quality:** 151 pytest cases (fixtures, parametrisation, mocked LLM and HTTP calls), ruff
   with security rules, GitHub Actions CI, and a Docker build smoke test.
 
 ## Architecture
@@ -66,7 +68,7 @@ Requires **Python 3.12+** (CI tests 3.12 and 3.13) and Git. Docker is optional: 
 **Windows (PowerShell)**
 
 ```powershell
-git clone <your-repo-url> document-assistant
+git clone https://github.com/Hoangchuyenanh/document-assistant-rag.git document-assistant
 cd document-assistant
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -78,7 +80,7 @@ uvicorn app.main:app --reload
 **macOS / Linux**
 
 ```bash
-git clone <your-repo-url> document-assistant && cd document-assistant
+git clone https://github.com/Hoangchuyenanh/document-assistant-rag.git document-assistant && cd document-assistant
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements-dev.txt
 cp .env.example .env
@@ -149,7 +151,7 @@ All settings are environment variables (see `.env.example`).
 
 ```bash
 ruff check . && ruff format --check .     # lint (including bandit security rules) and formatting
-pytest -q                                 # 150 tests, no network, no API key
+pytest -q                                 # 151 tests, no network, no API key
 python eval/run_eval.py                   # 30 held-out cases → eval/results.md (+ .json)
 python eval/security_retests.py           # 3 before/after retests → docs/evidence/security_retests.md
 python eval/run_eval.py --llm gemini      # optional live evaluation (uses your key)
@@ -220,7 +222,8 @@ Dockerfile, requirements*.txt, pyproject.toml, .env.example
 |---|---|
 | Goal 1: Ethics and Indigenous data | [`docs/ethics_and_data_policy.md`](docs/ethics_and_data_policy.md): two desk case analyses, data-acceptance rules (enforced in `app/security.py`), source-recording rules |
 | Goal 2: Cybersecurity | [`docs/security_threat_model.md`](docs/security_threat_model.md): top 5 OWASP API risks mapped to controls and tests; [`docs/evidence/security_retests.md`](docs/evidence/security_retests.md): 3 before/after retests |
-| Goal 4: Reliable software and LLM pipelines | `app/`, `tests/` (150 tests), [`docs/defect_log.md`](docs/defect_log.md) (2 defects from reproduction to regression test), [`eval/results.md`](eval/results.md), CI workflow, Dockerfile |
+| Goal 3: Software development tools | [`docs/merge_conflict_note.md`](docs/merge_conflict_note.md): deliberate merge conflict and its resolution; feature branches and a self-reviewed pull request with a failed and a passing [CI run](https://github.com/Hoangchuyenanh/document-assistant-rag/actions); `Dockerfile`, pinned `requirements*.txt` |
+| Goal 4: Reliable software and LLM pipelines | `app/`, `tests/` (151 tests), [`docs/defect_log.md`](docs/defect_log.md) (2 defects from reproduction to regression test), [`eval/results.md`](eval/results.md), CI workflow, Dockerfile |
 
 ## Limitations
 
