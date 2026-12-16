@@ -1,0 +1,8 @@
+FAILED tests/test_regression.py::test_da001_query_without_terms_returns_no_passages_even_at_zero_threshold[the of and]
+FAILED tests/test_regression.py::test_da001_query_without_terms_returns_no_passages_even_at_zero_threshold[?!? ... ---]
+FAILED tests/test_regression.py::test_da001_query_without_terms_returns_no_passages_even_at_zero_threshold[what is it?]
+FAILED tests/test_regression.py::test_da001_query_without_terms_is_refused_end_to_end[the of and]
+FAILED tests/test_regression.py::test_da001_query_without_terms_is_refused_end_to_end[?!? ... ---]
+FAILED tests/test_regression.py::test_da001_query_without_terms_is_refused_end_to_end[what is it?]
+FAILED tests/test_regression.py::test_da001_llm_is_never_called_with_empty_context
+7 failed, 1 warning in 0.94s

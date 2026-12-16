@@ -1,0 +1,4 @@
+# Optional dense-retrieval backend (RETRIEVER_BACKEND=embedding).
+# Not installed in CI or Docker: it pulls PyTorch and downloads a model on first use.
+-r requirements.txt
+sentence-transformers>=3.0

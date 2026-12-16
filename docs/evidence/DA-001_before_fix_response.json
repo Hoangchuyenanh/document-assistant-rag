@@ -1,0 +1,34 @@
+{
+  "status": 200,
+  "body": {
+    "answered": false,
+    "answer": "I can't answer that from the study notes I have access to. No sufficiently relevant source was found, so I won't guess.",
+    "refusal_reason": "no_supporting_source",
+    "citations": [],
+    "sources": [
+      {
+        "source_id": "py-venv",
+        "title": "Python virtual environments and dependencies",
+        "origin": "Sample study note written for this prototype",
+        "score": 0.0,
+        "cited": false
+      },
+      {
+        "source_id": "py-exceptions",
+        "title": "Python exceptions and error handling",
+        "origin": "Sample study note written for this prototype",
+        "score": 0.0,
+        "cited": false
+      },
+      {
+        "source_id": "py-logging",
+        "title": "Logging in Python services",
+        "origin": "Sample study note written for this prototype",
+        "score": 0.0,
+        "cited": false
+      }
+    ],
+    "llm_mode": "mock",
+    "request_id": "<random>"
+  }
+}

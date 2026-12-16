@@ -1,0 +1,6 @@
+# Captured 2026-12-17 while request_context used @app.middleware("http") (BaseHTTPMiddleware).
+# Probe: POST /ask with an 8 KiB generator body (chunked, no Content-Length), spying on Request.body().
+
+request.body() raised: ExceptionGroup ['HTTPException']
+with BaseHTTPMiddleware: 400
+response body: {"error":"http_error","detail":"There was an error parsing the body","request_id":"a986b02d3b114079"}
