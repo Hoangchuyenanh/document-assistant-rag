@@ -2,8 +2,6 @@
 
 from __future__ import annotations
 
-import os  # INTENTIONAL lint error (F401) for the CI demo
-
 import pytest
 
 from app import __version__
