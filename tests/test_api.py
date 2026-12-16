@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import pytest
 
+from app import __version__
 from app.llm import GeminiLLM, LLMUpstreamError
 from tests.conftest import TEST_API_KEY, SlowLLM, mock_llm
 
@@ -20,6 +21,10 @@ def test_health_reports_configuration_without_secrets(client):
     assert body["documents"] == 27
     assert body["auth_enabled"] is True
     assert TEST_API_KEY not in response.text
+
+
+def test_health_version_matches_package_version(client):
+    assert client.get("/health").json()["version"] == __version__
 
 
 @pytest.mark.parametrize(
