@@ -17,9 +17,6 @@ culturally restricted material.
 | Maiam nayri Wingara Indigenous Data Sovereignty principles | Aboriginal and Torres Strait Islander peoples' right to control the data ecosystem, and to data that is contextual, relevant, accountable and protective of individual and collective interests. |
 | CARE Principles for Indigenous Data Governance | Collective benefit, Authority to control, Responsibility, Ethics. |
 
-> Check the wording against the current published versions before you cite them in
-> assessed work. Codes are revised (the ACS Code changed in 2023).
-
 ---
 
 ## Case 1: Personal documents in a study assistant
@@ -172,5 +169,6 @@ All rules are checked by `app/security.py::validate_corpus_record`, called from
   assistant cannot stop someone typing personal information.
 - The citation check proves that an answer *points to* a retrieved source. It does not prove
   that the source *supports* every claim. Separate evaluation covers that (`eval/results.md`).
-- Both cases are desk analyses written by one student. They need tutor or peer review, as
-  planned in week 10 of the learning plan.
+- Both cases are desk analyses prepared by one student without community consultation
+  (initial documentation drafting was AI-assisted and is disclosed in the A3 report).
+  They have not yet received tutor or peer review, as planned in week 10 of the learning plan.
