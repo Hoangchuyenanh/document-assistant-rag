@@ -134,5 +134,7 @@ Timings vary between machines and are recorded in the evidence file only.
 | Secrets come from environment variables | Anyone who can run `docker inspect` can read them | A platform secret manager for any shared deployment |
 | Questions are sent to Gemini in live mode | User-typed personal data would leave the machine | Warn users (done in the README); consider PII scrubbing of questions |
 
-Goal 2 also covers the Canvas module and six PortSwigger Web Security Academy labs. Those
-are completed outside this repository and are **not** evidenced here.
+Goal 2 also covers the Canvas module and six PortSwigger Web Security Academy labs. The
+Canvas module was completed outside this repository (self-reported, with no completion
+screenshot stored here). The six solved PortSwigger lab screenshots are archived in this
+repository as the permanent backup for the Portfolium Goal 2 entry ([`docs/evidence/portswigger_labs/`](evidence/portswigger_labs/))
